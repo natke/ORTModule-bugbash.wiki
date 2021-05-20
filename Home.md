@@ -55,3 +55,15 @@ See also: https://github.com/pytorch/ort
 Chat with the team in the meeting chat
 
 Raise issues in this repo
+
+## Troubleshooting
+
+### Known errors
+
+You will likely see this error. There is a fix in progress for this.
+
+```
+root@2cd43d3e8c68:/workspace# python bert_for_sequence_classification.py
+2021-05-20 17:17:14.686143914 [E:onnxruntime:Default, provider_bridge_ort.cc:568 Ensure] Failed to load library libonnxruntime_providers_shared.so with error: libonnxruntime_providers_shared.so: cannot open shared object file: No such file or directory
+2021-05-20 17:17:14.686185312 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:2201 pybind11_init_onnxruntime_pybind11_state] Init provider bridge failed.
+```
