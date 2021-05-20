@@ -1,6 +1,6 @@
 # ORTModule Bug Bash instructions
 
-Also see https://github.com/pytorch/ort
+See also: https://github.com/pytorch/ort
 
 ## Prerequisites
 
