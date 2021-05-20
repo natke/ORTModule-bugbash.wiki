@@ -21,9 +21,7 @@ See also: https://github.com/pytorch/ort
   
 ## Add ORTModule to your training script
 
-* Download your training script
 
-  e.g. `wget https://raw.githubusercontent.com/pytorch/ort/main/tests/bert_for_sequence_classification.py`
   
 * Import ORTModule 
 
@@ -39,6 +37,10 @@ See also: https://github.com/pytorch/ort
 
   e.g. `docker run -it --gpus all --name my-experiments ort.cu111:latest`
   
+* Download your training script
+
+  e.g. `wget https://raw.githubusercontent.com/pytorch/ort/main/tests/bert_for_sequence_classification.py`
+
 * Install any dependencies of your training script
 
   e.g. `pip install wget pandas sklearn transformers`
