@@ -31,7 +31,7 @@ Also see https://github.com/pytorch/ort
   
 * Wrap your model in ORTModule
 
-  e.g. `https://github.com/pytorch/ort/blob/main/tests/bert_for_sequence_classification.py#L378`
+  e.g. https://github.com/pytorch/ort/blob/main/tests/bert_for_sequence_classification.py#L378
 
 ## Run
 
